@@ -33,5 +33,6 @@ Java, Spring Boot, IntelliJ, Gradle, MyBatis, MariaDB
 - 대용량 예매 요청 시 어떻게 대기 열 세울지 확인 필요(임계치 설정 필요)
 
 ## 📁  ERD
+![티켓파크](https://github.com/f-lab-edu/ticketpark/assets/171629691/e2482f65-a0af-4b3c-905e-5c2f192d3b92)
 
 ## 📁  Technical Issue
